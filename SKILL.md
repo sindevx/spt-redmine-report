@@ -1,6 +1,6 @@
 ---
 name: redmine-report
-description: This skill should be used when the user runs /spt-redmine-report, /spt-redmine-report-prepare, or /setup-spt-redmine-report, or asks to prepare a Redmine report, story, epic, or task breakdown from finished work. Evidence may come from vendor docs, Postman, Redmine issues, owner notes, specs, UAT logs, and code — not code alone. Writes draft files and checks them. Never writes to Redmine; pushing is a separate companion step afterwards.
+description: This skill should be used when the user runs /spt-redmine-report, /spt-redmine-report-prepare, or /setup-spt-redmine-report, or asks to prepare a Redmine report, story, epic, or task breakdown from finished work. Evidence may come from vendor docs, Postman, Redmine issues, owner notes, specs, UAT logs, and code — not code alone. Writes draft files and checks them. Never writes to Redmine. To push, create, update or close a Redmine issue, use the task-note skill: `task push` (cmd-task.md, Push to Redmine).
 ---
 
 # Redmine Release Report
